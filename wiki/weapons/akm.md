@@ -13,16 +13,20 @@ The **AKM** is a type of [Weapon](/wiki/qserf_weapons) in [QSERF](/wiki/qserf). 
 Added in the [May 2026 Combat Update](/wiki/qserf_3.12.0), it functions similarly to the now-removed AK-47, with some minor differences.
 
 ## Statistics
-|Ammunition|Accuracy (Aiming)|Accuracy (Hip Fire)|Equip Delay|Fire Rate     |
-|----------|-----------------|-------------------|-----------|--------------|
-|30        |17               |45                 |1.0s       |600 rounds/min|
+|Ammunition|Fire rate     |Accuracy (Aiming)|Accuracy (Hip fire)|
+|----------|--------------|-----------------|-------------------|
+|30        |600 rounds/min|17               |45                 |
 
-|              |Shortest Distance|Longest Distance|Null Distance|
-|--------------|-----------------|----------------|-------------|
-|Bullet Damage |22 damage        |14 damage       |0 damage     |
-|Bullet Falloff|50 studs         |80 studs        |250 studs    |
+|Equip delay|
+|-----------|
+|1.0s       |
 
-|Body Part|Damage Multiplier|
+|                  |Shortest distance|Longest distance|Null distance|
+|------------------|-----------------|----------------|-------------|
+|**Bullet damage** |22 damage        |14 damage       |0 damage     |
+|**Bullet falloff**|50 studs         |80 studs        |250 studs    |
+
+|Body part|Damage multiplier|
 |---------|-----------------|
 |Head     |1.4x             |
 |Limbs    |0.7x             |

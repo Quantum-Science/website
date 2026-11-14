@@ -12,16 +12,20 @@ The **Desert Eagle** is a type of [Weapon](/wiki/qserf_weapons) in [QSERF](/wiki
 
 
 ## Statistics
-|Ammunition|Accuracy (Aiming)|Accuracy (Hip Fire)|Equip Delay|Fire Rate     |
-|----------|-----------------|-------------------|-----------|--------------|
-|8         |16               |28                 |1.0s       |370 rounds/min|
+|Ammunition|Fire rate     |Accuracy (Aiming)|Accuracy (Hip fire)|
+|----------|--------------|-----------------|-------------------|
+|8         |370 rounds/min|16               |28                 |
 
-|              |Shortest Distance|Longest Distance|Null Distance|
-|--------------|-----------------|----------------|-------------|
-|Bullet Damage |56 damage        |26 damage       |0 damage     |
-|Bullet Falloff|30 studs         |60 studs        |200 studs    |
+|Equip delay|
+|-----------|
+|1.0s       |
 
-|Body Part|Damage Multiplier|
+|                  |Shortest distance|Longest distance|Null distance|
+|------------------|-----------------|----------------|-------------|
+|**Bullet damage** |56 damage        |26 damage       |0 damage     |
+|**Bullet falloff**|30 studs         |60 studs        |200 studs    |
+
+|Body part|Damage multiplier|
 |---------|-----------------|
 |Head     |1.5x             |
 

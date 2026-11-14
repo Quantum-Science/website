@@ -11,16 +11,20 @@ title: Raging Bull .44
 The **Raging Bull .44 (RG Bull .44)** is a type of [Weapon](/wiki/qserf_weapons) in [QSERF](/wiki/qserf). It is a semi-automatic revolver wielded by Tier 3 Raiders.
 
 ## Statistics
-|Ammunition|Accuracy (Aiming)|Accuracy (Hip Fire)|Equip Delay|Fire Rate     |
-|----------|-----------------|-------------------|-----------|--------------|
-|6         |16               |32                 |1.0s       |275 rounds/min|
+|Ammunition|Fire rate     |Accuracy (Aiming)|Accuracy (Hip fire)|
+|----------|--------------|-----------------|-------------------|
+|6         |275 rounds/min|16               |32                 |
 
-|              |Shortest Distance|Longest Distance|Null Distance|
-|--------------|-----------------|----------------|-------------|
-|Bullet Damage |55 damage        |25 damage       |0 damage     |
-|Bullet Falloff|25 studs         |50 studs        |150 studs    |
+|Equip delay|
+|-----------|
+|1.0s       |
 
-|Body Part|Damage Multiplier|
+|                  |Shortest distance|Longest distance|Null distance|
+|------------------|-----------------|----------------|-------------|
+|**Bullet damage** |55 damage        |25 damage       |0 damage     |
+|**Bullet falloff**|25 studs         |50 studs        |150 studs    |
+
+|Body part|Damage multiplier|
 |---------|-----------------|
 |Head     |1.5x             |
 

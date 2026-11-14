@@ -13,16 +13,20 @@ The **M4A1 Silenced (M4A1-S)** is a type of [Weapon](/wiki/qserf_weapons) in [QS
 Added in the [May 2026 Combat Update](/wiki/qserf_3.12.0), it serves as a variant of the [M4A1](/wiki/m4a1) that provides improved precision alongside an added holographic sight.
 
 ## Statistics
-|Ammunition|Accuracy (Aiming)|Accuracy (Hip Fire)|Equip Delay|Fire Rate     |
-|----------|-----------------|-------------------|-----------|--------------|
-|30        |17               |45                 |1.2s       |750 rounds/min|
+|Ammunition|Fire rate     |Accuracy (Aiming)|Accuracy (Hip fire)|
+|----------|--------------|-----------------|-------------------|
+|30        |750 rounds/min|17               |45                 |
 
-|              |Shortest Distance|Longest Distance|Null Distance|
-|--------------|-----------------|----------------|-------------|
-|Bullet Damage |20 damage        |12 damage       |0 damage     |
-|Bullet Falloff|45 studs         |85 studs        |250 studs    |
+|Equip delay|
+|-----------|
+|1.2s       |
 
-|Body Part|Damage Multiplier|
+|                  |Shortest distance|Longest distance|Null distance|
+|------------------|-----------------|----------------|-------------|
+|**Bullet damage** |20 damage        |12 damage       |0 damage     |
+|**Bullet falloff**|45 studs         |85 studs        |250 studs    |
+
+|Body part|Damage multiplier|
 |---------|-----------------|
 |Head     |1.4x             |
 |Limbs    |0.7x             |

@@ -11,16 +11,20 @@ title: Remington 870
 The **Remington 870 (R870)** is a type of [Weapon](/wiki/qserf_weapons) in [QSERF](/wiki/qserf). It is a pump-action shotgun wielded by Tier 1 Raiders and [QDF](/wiki/qdf)'s Junior Field Operatives.
 
 ## Statistics
-|Ammunition          |Accuracy (Aiming)|Accuracy (Hip Fire)|Equip Delay|Fire Rate    |
-|--------------------|-----------------|-------------------|-----------|-------------|
-|8 rounds, 8 pellets |50               |65                 |1.0s       |65 rounds/min|
+|Ammunition          |Fire rate    |Accuracy (Aiming)|Accuracy (Hip fire)|
+|--------------------|-------------|-----------------|-------------------|
+|8 rounds, 8 pellets |65 rounds/min|50               |65                 |
 
-|              |Shortest Distance|Longest Distance|Null Distance|
-|--------------|-----------------|----------------|-------------|
-|Pellet Damage |13 damage        |8 damage        |0 damage     |
-|Pellet Falloff|10 studs         |30 studs        |250 studs    |
+|Equip delay|
+|-----------|
+|1.0s       |
 
-|Body Part|Damage Multiplier|
+|                  |Shortest distance|Longest distance|Null distance|
+|------------------|-----------------|----------------|-------------|
+|**Pellet damage** |13 damage        |8 damage        |0 damage     |
+|**Pellet falloff**|10 studs         |30 studs        |250 studs    |
+
+|Body part|Damage multiplier|
 |---------|-----------------|
 |Head     |1.3x             |
 |Limbs    |0.9x             |

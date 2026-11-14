@@ -11,16 +11,20 @@ title: GLOCK 17
 The **GLOCK 17 (G-17)** is a type of [Weapon](/wiki/qserf_weapons) in [QSERF](/wiki/qserf). It is a semi-automatic pistol wielded by Tier 1 Raiders and [QDF](/wiki/qdf)'s Operatives in Training.
 
 ## Statistics
-|Ammunition|Accuracy (Aiming)|Accuracy (Hip Fire)|Equip Delay|Fire Rate     |
-|----------|-----------------|-------------------|-----------|--------------|
-|17        |20               |35                 |0.5s       |650 rounds/min|
+|Ammunition|Fire rate     |Accuracy (Aiming)|Accuracy (Hip fire)|
+|----------|--------------|-----------------|-------------------|
+|17        |650 rounds/min|20               |35                 |
 
-|              |Shortest Distance|Longest Distance|Null Distance|
-|--------------|-----------------|----------------|-------------|
-|Bullet Damage |16 damage        |3 damage        |0 damage     |
-|Bullet Falloff|40 studs         |55 studs        |150 studs    |
+|Equip delay|
+|-----------|
+|0.5s       |
 
-|Body Part|Damage Multiplier|
+|                  |Shortest distance|Longest distance|Null distance|
+|------------------|-----------------|----------------|-------------|
+|**Bullet damage** |16 damage        |3 damage        |0 damage     |
+|**Bullet falloff**|40 studs         |55 studs        |150 studs    |
+
+|Body part|Damage multiplier|
 |---------|-----------------|
 |Head     |1.3x             |
 |Limbs    |0.8x             |

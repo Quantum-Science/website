@@ -11,16 +11,20 @@ title: RPK
 The **RPK** is a type of [Weapon](/wiki/qserf_weapons) in [QSERF](/wiki/qserf). It is an automatic machine gun wielded by Tier 3 Raiders.
 
 ## Statistics
-|Ammunition|Accuracy (Aiming)|Accuracy (Hip Fire)|Equip Delay|Fire Rate     |Movement debuff|
-|----------|-----------------|-------------------|-----------|--------------|---------------|
-|45        |22               |75                 |1.5s       |600 rounds/min|16%            |
+|Ammunition|Fire rate     |Accuracy (Aiming)|Accuracy (Hip fire)|
+|----------|--------------|-----------------|-------------------|
+|45        |600 rounds/min|22               |75                 |
 
-|              |Shortest Distance|Longest Distance|Null Distance|
-|--------------|-----------------|----------------|-------------|
-|Bullet Damage |25 damage        |18 damage       |0 damage     |
-|Bullet Falloff|50 studs         |80 studs        |250 studs    |
+|Equip delay|Movement debuff|Team limits|
+|-----------|---------------|-----------|
+|1.5s       |16%            |2 per team |
 
-|Body Part|Damage Multiplier|
+|                  |Shortest distance|Longest distance|Null distance|
+|------------------|-----------------|----------------|-------------|
+|**Bullet damage** |25 damage        |18 damage       |0 damage     |
+|**Bullet falloff**|50 studs         |80 studs        |250 studs    |
+
+|Body part|Damage multiplier|
 |---------|-----------------|
 |Head     |1.4x             |
 |Limbs    |0.8x             |

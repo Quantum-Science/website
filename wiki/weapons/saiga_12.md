@@ -11,16 +11,20 @@ title: Saiga-12
 The **Saiga-12** is a type of [Weapon](/wiki/qserf_weapons) in [QSERF](/wiki/qserf). It is a semi-automatic shotgun wielded by Tier 3 Raiders.
 
 ## Statistics
-|Ammunition          |Accuracy (Aiming)|Accuracy (Hip Fire)|Equip Delay|Fire Rate     |
-|--------------------|-----------------|-------------------|-----------|--------------|
-|16 shells, 8 pellets|60               |72                 |1.0s       |350 rounds/min|
+|Ammunition          |Fire rate     |Accuracy (Aiming)|Accuracy (Hip fire)|
+|--------------------|--------------|-----------------|-------------------|
+|16 shells, 8 pellets|350 rounds/min|60               |72                 |
 
-|              |Shortest Distance|Longest Distance|Null Distance|
-|--------------|-----------------|----------------|-------------|
-|Pellet Damage |11 damage        |4 damage        |0 damage     |
-|Pellet Falloff|15 studs         |30 studs        |100 studs    |
+|Equip delay|Team limits|
+|-----------|-----------|
+|1.0s       |2 per team |
 
-|Body Part|Damage Multiplier|
+|                  |Shortest distance|Longest distance|Null distance|
+|------------------|-----------------|----------------|-------------|
+|**Pellet damage** |11 damage        |4 damage        |0 damage     |
+|**Pellet falloff**|15 studs         |30 studs        |100 studs    |
+
+|Body part|Damage multiplier|
 |---------|-----------------|
 |Head     |1.4x             |
 |Limbs    |0.9x             |

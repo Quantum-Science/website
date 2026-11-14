@@ -11,16 +11,20 @@ title: Vector-45
 The **Vector-45** is a type of [Weapon](/wiki/qserf_weapons) in [QSERF](/wiki/qserf). It is an automatic submachine gun wielded by [QDF](/wiki/qdf)'s Warrant Officers and CIU's Senior Operators.
 
 ## Statistics
-|Ammunition|Accuracy (Aiming)|Accuracy (Hip Fire)|Equip Delay|Fire Rate      |
-|----------|-----------------|-------------------|-----------|---------------|
-|25        |16               |30                 |1.0s       |1200 rounds/min|
+|Ammunition|Fire rate      |Accuracy (Aiming)|Accuracy (Hip fire)|
+|----------|---------------|-----------------|-------------------|
+|25        |1200 rounds/min|16               |30                 |
 
-|              |Shortest Distance|Longest Distance|Null Distance|
-|--------------|-----------------|----------------|-------------|
-|Bullet Damage |18 damage        |10 damage       |0 damage     |
-|Bullet Falloff|35 studs         |60 studs        |250 studs    |
+|Equip delay|
+|-----------|
+|1.0s       |
 
-|Body Part|Damage Multiplier|
+|                  |Shortest distance|Longest distance|Null distance|
+|------------------|-----------------|----------------|-------------|
+|**Bullet damage** |18 damage        |10 damage       |0 damage     |
+|**Bullet falloff**|35 studs         |60 studs        |250 studs    |
+
+|Body part|Damage multiplier|
 |---------|-----------------|
 |Head     |1.6x             |
 |Limbs    |0.9x             |

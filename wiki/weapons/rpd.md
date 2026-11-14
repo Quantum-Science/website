@@ -11,16 +11,20 @@ title: RPD
 The **RPD** is a type of [Weapon](/wiki/qserf_weapons) in [QSERF](/wiki/qserf). It is an automatic machine gun wielded by Tier 4 Raiders.
 
 ## Statistics
-|Ammunition|Accuracy (Aiming)|Accuracy (Hip Fire)|Equip Delay|Fire Rate     |Movement debuff|
-|----------|-----------------|-------------------|-----------|--------------|---------------|
-|75        |24               |100                |2.0s       |675 rounds/min|28%            |
+|Ammunition|Fire rate     |Accuracy (Aiming)|Accuracy (Hip fire)|
+|----------|--------------|-----------------|-------------------|
+|75        |675 rounds/min|24               |100                |
 
-|              |Shortest Distance|Longest Distance|Null Distance|
-|--------------|-----------------|----------------|-------------|
-|Bullet Damage |28 damage        |20 damage       |0 damage     |
-|Bullet Falloff|70 studs         |110 studs       |250 studs    |
+|Equip delay|Movement debuff|Team limits|
+|-----------|---------------|-----------|
+|2.0s       |28%            |1 per team |
 
-|Body Part|Damage Multiplier|
+|                  |Shortest distance|Longest distance|Null distance|
+|------------------|-----------------|----------------|-------------|
+|**Bullet damage** |28 damage        |20 damage       |0 damage     |
+|**Bullet falloff**|70 studs         |110 studs       |250 studs    |
+
+|Body part|Damage multiplier|
 |---------|-----------------|
 |Head     |1.5x             |
 |Limbs    |0.9x             |

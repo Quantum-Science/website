@@ -11,16 +11,20 @@ title: GLOCK 18 Duals
 The **GLOCK 18 Duals** are a type of [Weapon](/wiki/qserf_weapons) in [QSERF](/wiki/qserf). They are automatic pistols wielded by Tier 4 Raiders, [QDF](/wiki/qdf)'s Junior Field Officers, and QDF Squadron Operators.
 
 ## Statistics
-|Ammunition|Accuracy (Hip Fire)|Equip Delay|Fire Rate     |
-|----------|-------------------|-----------|--------------|
-|36        |55                 |1.0s       |900 rounds/min|
+|Ammunition|Fire rate     |Accuracy|
+|----------|--------------|--------|
+|36        |900 rounds/min|55      |
 
-|              |Shortest Distance|Longest Distance|Null Distance|
-|--------------|-----------------|----------------|-------------|
-|Bullet Damage |16 damage        |5 damage        |0 damage     |
-|Bullet Falloff|30 studs         |60 studs        |150 studs    |
+|Equip delay|
+|-----------|
+|1.0s       |
 
-|Body Part|Damage Multiplier|
+|                  |Shortest distance|Longest distance|Null distance|
+|------------------|-----------------|----------------|-------------|
+|**Bullet damage** |16 damage        |5 damage        |0 damage     |
+|**Bullet falloff**|30 studs         |60 studs        |150 studs    |
+
+|Body part|Damage multiplier|
 |---------|-----------------|
 |Head     |1.2x             |
 |Limbs    |0.8x             |

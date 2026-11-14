@@ -11,16 +11,20 @@ title: KRISS Vector
 The **KRISS Vector** is a type of [Weapon](/wiki/qserf_weapons) in [QSERF](/wiki/qserf). It is an automatic submachine gun wielded by [QDF](/wiki/qdf)'s Field Operatives.
 
 ## Statistics
-|Ammunition|Accuracy (Aiming)|Accuracy (Hip Fire)|Equip Delay|Fire Rate      |
-|----------|-----------------|-------------------|-----------|---------------|
-|33        |22               |42                 |1.0s       |1200 rounds/min|
+|Ammunition|Fire rate      |Accuracy (Aiming)|Accuracy (Hip fire)|
+|----------|---------------|-----------------|-------------------|
+|33        |1200 rounds/min|22               |42                 |
 
-|              |Shortest Distance|Longest Distance|Null Distance|
-|--------------|-----------------|----------------|-------------|
-|Bullet Damage |12 damage        |6 damage        |0 damage     |
-|Bullet Falloff|30 studs         |55 studs        |150 studs    |
+|Equip delay|
+|-----------|
+|1.0s       |
 
-|Body Part|Damage Multiplier|
+|                  |Shortest distance|Longest distance|Null distance|
+|------------------|-----------------|----------------|-------------|
+|**Bullet damage** |12 damage        |6 damage        |0 damage     |
+|**Bullet falloff**|30 studs         |55 studs        |150 studs    |
+
+|Body part|Damage multiplier|
 |---------|-----------------|
 |Head     |1.3x             |
 |Limbs    |0.7x             |

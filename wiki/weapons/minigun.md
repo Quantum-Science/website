@@ -11,16 +11,20 @@ title: MIN-134
 The **MIN-134** is a type of [Weapon](/wiki/qserf_weapons) in [QSERF](/wiki/qserf). It is an automatic rotary machine gun wielded by Tier 3 Raiders and [QDF](/wiki/qdf)'s Specialists.
 
 ## Statistics
-|Ammunition    |Accuracy           |Equip Delay|Fire Rate      |Movement debuff|
-|--------------|-------------------|-----------|---------------|---------------|
-|1300 (one-use)|30                 |3s         |2600 rounds/min|55%            |
+|Ammunition    |Fire Rate      |Accuracy           |
+|--------------|---------------|-------------------|
+|1300 (one-use)|2600 rounds/min|30                 |
 
-|              |Shortest Distance|Longest Distance|Null Distance|
-|--------------|-----------------|----------------|-------------|
-|Bullet Damage |15 damage        |8 damage        |0 damage     |
-|Bullet Falloff|45 studs         |75 studs        |250 studs    |
+|Equip delay|Movement debuff|Team limits|
+|-----------|---------------|-----------|
+|3s         |55%            |1 per team |
 
-|Body Part|Damage Multiplier|
+|                  |Shortest distance|Longest distance|Null distance|
+|------------------|-----------------|----------------|-------------|
+|**Bullet damage** |15 damage        |8 damage        |0 damage     |
+|**Bullet falloff**|45 studs         |75 studs        |250 studs    |
+
+|Body part|Damage multiplier|
 |---------|-----------------|
 |Head     |1.3x             |
 |Limbs    |0.8x             |

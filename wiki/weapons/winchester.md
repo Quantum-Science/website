@@ -13,16 +13,20 @@ The **Winchester M70** is a type of [Weapon](/wiki/qserf_weapons) in [QSERF](/wi
 ## Statistics
 The weapon is intended for long-range usage, and has an inversed damage falloff.
 
-|Ammunition|Accuracy (Aiming)|Accuracy (Hip Fire)|Equip Delay|Fire Rate    |
-|----------|-----------------|-------------------|-----------|-------------|
-|5         |0                |100                |0.5s       |40 rounds/min|
+|Ammunition|Fire rate    |Accuracy (Aiming)|Accuracy (Hip fire)|
+|----------|-------------|-----------------|-------------------|
+|5         |40 rounds/min|0                |100                |
 
-|              |Shortest Distance|Longest Distance|Null Distance|
-|--------------|-----------------|----------------|-------------|
-|Pellet Damage |75 damage        |125 damage      |0 damage     |
-|Pellet Falloff|50 studs         |100 studs       |1000 studs   |
+|Equip delay|
+|-----------|
+|0.5s       |
 
-|Body Part|Damage Multiplier|
+|                  |Shortest distance|Longest distance|Null distance|
+|------------------|-----------------|----------------|-------------|
+|**Bullet damage** |75 damage        |125 damage      |0 damage     |
+|**Bullet falloff**|50 studs         |100 studs       |1000 studs   |
+
+|Body part|Damage multiplier|
 |---------|-----------------|
 |Head     |2.0x             |
 

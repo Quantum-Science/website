@@ -8,7 +8,7 @@ title: XLS Mark II
 }}
 {{stub}}
 
-The **XLS Mark II** is a type of [Weapon](/wiki/qserf_weapons) in [QSERF](/wiki/qserf). It is an admin-exclusive weapon that was previously obtainable on both combative teams by defeating the Overseer Guardian during the 2022 Halloween Event.
+The **XLS Mark II** is a type of [Weapon](/wiki/qserf_weapons) in [QSERF](/wiki/qserf). It is an admin-exclusive weapon that was previously obtainable on both combative teams by defeating the [Overseer Guardian](/wiki/overseer_guardian) during the 2022 Halloween Event.
 
 ## Statistics
 |Ammunition|Fire rate     |Accuracy|

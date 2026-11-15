@@ -13,8 +13,8 @@ Combatives are able to utilise [Armor](/wiki/qserf_armor) to protect themselves 
 All bullet damage has a gradual distance-based falloff, usually the closer you are means more damage, but this can also be inversed for certain weapons. Any bullets past the null distance have no effect.
 
 ### List of Firearms
-|Weapon                                        |Type of Firearm                     |Wielded by Raiders?|Wielded by Security?    |
-|----------------------------------------------|------------------------------------|-------------------|------------------------|
+|Weapon                                |Type of Firearm             |Wielded by Raiders?|Wielded by Security?    |
+|--------------------------------------|----------------------------|-------------------|------------------------|
 |[AA-12](/wiki/aa_12)                  |Automatic shotgun           |No                 |Yes                     |
 |[AK-74](/wiki/ak_74)                  |Automatic assault rifle     |Yes                |No                      |
 |[AKM](/wiki/akm)                      |                           ^|Yes                |No                      |
@@ -39,40 +39,40 @@ All bullet damage has a gradual distance-based falloff, usually the closer you a
 |[Saiga-12](/wiki/saiga_12)            |Semi-automatic shotgun      |Yes                |No                      |
 |[Vector-45](/wiki/vector_45)          |Automatic submachine gun    |No                 |Yes                     |
 |[Winchester M70](/wiki/winchester)    |Bolt-action sniper rifle    |No                 |Yes                     |
-|GLOCK TEST                                    |Special developer pistol    |**Admin-only item**                        ||
-|XLS Mark II                                   |Semi-automatic pistol       |**Admin-only item (previously obtainable)**||
+|[GLOCK TEST](/wiki/glock_test)        |Special developer pistol    |**Admin-only item**                        ||
+|[XLS Mark II](/wiki/xls)              |Semi-automatic pistol       |**Admin-only item (previously obtainable)**||
 
 ## Melees
-|Weapon       |Wielded by Raiders?|Wielded by Security?    |
-|-------------|-------------------|------------------------|
-|Baton        |No                 |Yes                     |
-|Crowbar      |Yes                |No                      |
-|Riot Shield  |No                 |Yes                     |
-|Boxing Gloves|**Admin-only item**                        ||
-|Crucible     |                                          ^||
-|Frying Pan   |**Admin-only item (previously obtainable)**||
-|Katana       |**Admin-only item**                        ||
-|Military Axe |**Admin-only item**                        ||
-|Overseer Axe |**Admin-only item (previously obtainable)**||
+|Weapon                          |Wielded by Raiders?|Wielded by Security?    |
+|--------------------------------|-------------------|------------------------|
+|[Baton](/wiki/baton)            |No                 |Yes                     |
+|[Crowbar](/wiki/crowbar)        |Yes                |No                      |
+|[Riot Shield](/wiki/riot_shield)|No                 |Yes                     |
+|Boxing Gloves                   |**Admin-only item**                        ||
+|Crucible                        |                                          ^||
+|Frying Pan                      |**Admin-only item (previously obtainable)**||
+|Katana                          |**Admin-only item**                        ||
+|Military Axe                    |**Admin-only item**                        ||
+|Overseer Axe                    |**Admin-only item (previously obtainable)**||
 
 ## Throwables
-|Weapon      |Wielded by Raiders?|Wielded by Security?    |
-|------------|-------------------|------------------------|
-|Frag Grenade|Yes                |Yes                     |
-|Bat Grenade |**Admin-only item (previously obtainable)**||
-|Ice Spear   |                                          ^||
+|Weapon                            |Wielded by Raiders?|Wielded by Security?    |
+|----------------------------------|-------------------|------------------------|
+|[Frag Grenade](/wiki/frag_grenade)|Yes                |Yes                     |
+|Bat Grenade                       |**Admin-only item (previously obtainable)**||
+|Ice Spear                         |                                          ^||
 
 ## Special
-|Weapon   |Wielded by Raiders?|Wielded by Security?|
-|---------|-------------------|--------------------|
-|Flame-A21|Yes                |No                  |
+|Weapon                         |Wielded by Raiders?|Wielded by Security?|
+|-------------------------------|-------------------|--------------------|
+|[Flame-A21](/wiki/flamethrower)|Yes                |No                  |
 
 ## Removed Weapons
 |Weapon                      |Description                                                                         |
 |----------------------------|------------------------------------------------------------------------------------|
-|[AK-47](/wiki/ak_47)|Was an automatic assault rifle wielded by raiders, **replaced by the AK-74**.       |
-|FN FAL                      |Was a semi-automatic rifle wielded by both combat teams, **replaced by the L1A1**.  |
+|[AK-47](/wiki/ak_47)|Was an automatic assault rifle wielded by raiders, **replaced by the [AK-74](/wiki/ak_74)**.       |
+|FN FAL                      |Was a semi-automatic rifle wielded by both combat teams, **replaced by the [L1A1](/wiki/l1a1)**.  |
 |Eyelander                   |Was an admin item, previously used in a halloween boss event, removed due to its texture containing blood.|
-|Knife                       |Was a basic raider weapon, **replaced by the Crowbar**.                             |
+|Knife                       |Was a basic raider weapon, **replaced by the [Crowbar](/wiki/crowbar)**.                             |
 |M16                         |Was an automatic assault rifle wielded by security, removed with the introduction of [MGKS2](/wiki/modular_gun_kit_system).|
 |P320                        |Was a semi-automatic pistol wielded by security, removed with the introduction of [MGKS2](/wiki/modular_gun_kit_system).|

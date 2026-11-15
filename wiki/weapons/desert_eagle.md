@@ -8,8 +8,7 @@ title: Desert Eagle
 }}
 {{stub}}
 
-The **Desert Eagle** is a type of [Weapon](/wiki/qserf_weapons) in [QSERF](/wiki/qserf). It is a semi-automatic pistol wielded by [QDF](/wiki/qdf)'s Junior Field Officers and QDF's Junior Squadron Operators.
-
+The **Desert Eagle** is a type of [Weapon](/wiki/qserf_weapons) in [QSERF](/wiki/qserf). It is a semi-automatic pistol wielded by [QDF](/wiki/qdf)'s Junior Field Officers and QDF's Squadron Entrants.
 
 ## Statistics
 |Ammunition|Fire rate     |Accuracy (Aiming)|Accuracy (Hip fire)|

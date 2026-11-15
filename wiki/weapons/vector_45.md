@@ -8,7 +8,7 @@ title: Vector-45
 }}
 {{stub}}
 
-The **Vector-45** is a type of [Weapon](/wiki/qserf_weapons) in [QSERF](/wiki/qserf). It is an automatic submachine gun wielded by [QDF](/wiki/qdf)'s Warrant Officers and CIU's Senior Operators.
+The **Vector-45** is a type of [Weapon](/wiki/qserf_weapons) in [QSERF](/wiki/qserf). It is an automatic submachine gun wielded by [QDF](/wiki/qdf)'s Warrant Officers and CIU's Vanguards.
 
 ## Statistics
 |Ammunition|Fire rate      |Accuracy (Aiming)|Accuracy (Hip fire)|
